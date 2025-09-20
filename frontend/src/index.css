@@ -11,3 +11,16 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.nav-link{
+  margin-left: 40px;
+}
+
+.icon i {
+  padding-right: 21px;
+  font-size:large;
+}
+.a-link a{
+  text-decoration: none;
+  color: rgb(93, 93, 93);
+}
