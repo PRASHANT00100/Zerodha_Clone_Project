@@ -1,10 +1,13 @@
 import React from 'react';
+import CreatTicket from './CreateTicket';
+import Hero from './Hero';
 
 function SupportPage() {
     return ( 
-        <h1>
-            SupportPage
-        </h1>
+        <>
+        <Hero/>
+        <CreatTicket/>
+        </>
      );
 }
 
