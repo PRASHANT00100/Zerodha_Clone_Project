@@ -24,3 +24,24 @@ code {
   text-decoration: none;
   color: rgb(93, 93, 93);
 }
+
+#supportHero{
+  background-color: rgb(56 ,126 , 209);
+  color: white;
+}
+#supportHero a{
+  color: white;
+  margin-left: 20px;
+}
+#supportWraper{
+  margin: 0 150px;
+  display: flex;
+  justify-content:space-between;
+}
+#supportHero input{
+  padding: 15px 30px;
+  width: 100%;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+}

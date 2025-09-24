@@ -19,7 +19,7 @@ function CreatTicket() {
             </div>
             <div className='col-4 p-5 mt-3 mb-2'>
                 <h4 className='mb-3'>
-                   <i class="fa-solid fa-plus-circle "></i> Your Zerodha Account
+                  <i class="fa-solid fa-circle-user"></i> Your Zerodha Account
                 </h4 >
                 <a href=''style={{textDecoration:'none', lineHeight:'2.5'}}>Your Profile </a><br/>
                 <a href=''style={{textDecoration:'none', lineHeight:'2.5'}}>Account modification </a><br/>
@@ -29,7 +29,7 @@ function CreatTicket() {
             </div>
             <div className='col-4 p-5 mt-3 mb-2'>
                 <h4 className='mb-3'>
-                   <i class="fa-solid fa-plus-circle "></i> Kite
+                   <i class="fa-solid fa-indian-rupee-sign"></i> Kite
                 </h4 >
                 <a href=''style={{textDecoration:'none', lineHeight:'2.5'}}>IPO </a><br/>
                 <a href=''style={{textDecoration:'none', lineHeight:'2.5'}}>Trading FAQs </a><br/>
@@ -40,7 +40,7 @@ function CreatTicket() {
             </div>
             <div className='col-4 p-5 mt-3 mb-2'>
                 <h4 className='mb-3'>
-                   <i class="fa-solid fa-plus-circle "></i> Funds </h4>
+                   <i class="fa-solid fa-hands-bound"></i> Funds </h4>
                 <a href=''style={{textDecoration:'none', lineHeight:'2.5'}}>Add money</a><br/>
                 <a href=''style={{textDecoration:'none', lineHeight:'2.5'}}>Withdraw money </a><br/>
                 <a href=''style={{textDecoration:'none', lineHeight:'2.5'}}>Add bank accounts </a><br/>
@@ -49,7 +49,7 @@ function CreatTicket() {
             </div>
             <div className='col-4 p-5 mt-3 mb-2'>
                 <h4 className='mb-3'>
-                   <i class="fa-solid fa-plus-circle "></i> Console
+                   <i class="fa-solid fa-circle-half-stroke"></i> Console
                 </h4 >
                 <a href=''style={{textDecoration:'none', lineHeight:'2.5'}}>Portfolio </a><br/>
                 <a href=''style={{textDecoration:'none', lineHeight:'2.5'}}>Corporate actions </a><br/>
@@ -60,7 +60,7 @@ function CreatTicket() {
             </div>
             <div className='col-4 p-5 mt-3 mb-2'>
                 <h4 className='mb-3'>
-                   <i class="fa-solid fa-plus-circle "></i> Coin
+                   <i class="fa-solid fa-coins"></i> Coin
                 </h4 >
                 <a href=''style={{textDecoration:'none', lineHeight:'2.5'}}>Mutual funds </a><br/>
                 <a href=''style={{textDecoration:'none', lineHeight:'2.5'}}>National Pension Scheme (NPS) </a><br/>
