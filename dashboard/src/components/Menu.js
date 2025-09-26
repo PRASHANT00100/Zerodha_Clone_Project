@@ -13,32 +13,42 @@ const Menu = () => {
     setIsProfileDropdownOpen(! IsProfileDropdownOpen);
    }
 
+   const menuclass="menu";
+   const ActiveMenuclass="menu selected"
+
   return (
     <div className="menu-container">
       <img src="logo.png" style={{ width: "50px" }} />
       <div className="menus">
         <ul>
           <li>
-            <p>Dashboard</p>
+            <Link style={{textDecoration:'none'}} to='/' onClick={()=>handleMenuClick(0)}>
+            <p className={selectMenu===0 ? ActiveMenuclass : menuclass}>Dashboard</p>
+            </Link>
           </li>
           <li>
-            <p>Orders</p>
+             <Link style={{textDecoration:'none'}} to='/orders' onClick={()=>handleMenuClick(1)}>
+            <p className={selectMenu===1 ? ActiveMenuclass : menuclass}>Orders</p></Link>
           </li>
           <li>
-            <p>Holdings</p>
+             <Link style={{textDecoration:'none'}} to='/holdings' onClick={()=>handleMenuClick(2)}>
+            <p className={selectMenu===2 ? ActiveMenuclass : menuclass}>Holdings</p></Link>
           </li>
           <li>
-            <p>Positions</p>
+             <Link style={{textDecoration:'none'}} to='/positions' onClick={()=>handleMenuClick(3)}>
+            <p className={selectMenu===3 ? ActiveMenuclass : menuclass}>Positions</p></Link>
           </li>
           <li>
-            <p>Funds</p>
+             <Link style={{textDecoration:'none'}} to='/funds' onClick={()=>handleMenuClick(4)}>
+            <p className={selectMenu===4 ? ActiveMenuclass : menuclass}>Funds</p></Link>
           </li>
           <li>
-            <p>Apps</p>
+             <Link style={{textDecoration:'none'}} to='/apps' onClick={()=>handleMenuClick(5)}>
+            <p className={selectMenu===5 ? ActiveMenuclass : menuclass}>Apps</p></Link>
           </li>
         </ul>
         <hr />
-        <div className="profile" >
+        <div className="profile" onClick={handleProfileClick} >
           <div className="avatar">ZU</div>
           <p className="username">USERID</p>
         </div>
