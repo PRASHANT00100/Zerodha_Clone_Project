@@ -1,4 +1,4 @@
-import { Schema } from "mongoose";
+const { Schema }=require("mongoose");
 
 const HoldingSchema = new Schema({
     name: String,

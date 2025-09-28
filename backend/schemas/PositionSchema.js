@@ -1,4 +1,4 @@
-import { Schema } from "mongoose";
+const { Schema }= require("mongoose");
 
 const PositionSchema = new Schema ({
     product: String,
@@ -9,6 +9,6 @@ const PositionSchema = new Schema ({
     net: String,
     day: String,
     isLoss: Boolean,
-})
+});
 
-module.exports = {PositionSchema};
+module.exports = {PositionSchema }
