@@ -2,6 +2,9 @@ require('dotenv').config();
 
 const express = require("express");
 const mongoose=require('mongoose');
+const bodyParser =require('body-parser');
+const cors =require('cors');
+
 const app = express();
 
 const port = process.env.PORT || 3002 ;
@@ -51,6 +54,20 @@ const {PositionModel} =require('./models/PositionModel');
 //        });
 //       res.send("data was save");
 // })
+
+app.use(cors());
+app.use(bodyParser.json());
+
+
+app.get('/allHoldings' , async(req , res)=>{
+    let allHoldings = await HoldingModel.find({});
+    res.json(allHoldings);
+});
+
+app.get('/allPositions' , async(req , res)=>{
+    let allPositions = await PositionModel.find({});
+    res.json(allPositions);
+})
 
 app.listen(port , ()=>{
     console.log("App is started");
