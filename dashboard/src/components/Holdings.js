@@ -1,6 +1,5 @@
 import React , {useState , useEffect} from "react";
 import axios from 'axios';
-import { data } from "react-router-dom";
 import { VarticalGraph } from "./VarticalGraph";
 // import { holdings } from "../data/data";
 
